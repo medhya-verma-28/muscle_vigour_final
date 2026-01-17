@@ -1,0 +1,3 @@
+[submodule "muscle_vigour/mv_app/fitness-tribe-ai"]
+	path = muscle_vigour/mv_app/fitness-tribe-ai
+	url = https://github.com/fitness-tribe/fitness-tribe-ai
