@@ -1,0 +1,327 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #050505; /* Deep Black Background */
+    color: #ffffff;
+    overflow-x: hidden;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(5, 5, 5, 0.95);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+.logo-container {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center; /* Center the logo */
+    transform: translateX(100px); /* Offset to balance the buttons on the right */
+}
+
+@media (max-width: 768px) {
+    .logo-container {
+        transform: none;
+        justify-content: flex-start;
+    }
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.logo_main {
+    width: 100%;
+    max-width: 120px;
+    height:90px;
+    display: flex;
+    justify-content: left;
+    align-items: left;
+
+}
+/* Color Classes */
+.highlight-green {
+    color: #00ff88; /* Neon Green */
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.highlight-blue {
+    color: #00ccff; /* Neon Blue */
+    text-shadow: 0 0 10px rgba(0, 204, 255, 0.5);
+}
+
+/* Auth Buttons */
+.auth-buttons .btn {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 15px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.btn-login {
+    background: transparent;
+    border: 2px solid #00ff88;
+    color: #00ff88;
+}
+
+.btn-login:hover {
+    background: #00ff88;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+}
+
+.btn-signup {
+    background: transparent;
+    border: 2px solid #00ccff;
+    color: #00ccff;
+}
+
+.btn-signup:hover {
+    background: #00ccff;
+    color: #000;
+    box-shadow: 0 0 15px rgba(0, 204, 255, 0.6);
+}
+
+/* Main Content & Slider */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding-top: 80px; /* Offset for fixed header */
+}
+
+/* Background Abstract Shapes (Floating Glows) */
+.bg-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: -1;
+    opacity: 0.3;
+}
+
+.shape-1 {
+    width: 400px;
+    height: 400px;
+    background: #00ff88;
+    top: 15%;
+    left: 15%;
+    animation: float 6s infinite ease-in-out;
+}
+
+.shape-2 {
+    width: 500px;
+    height: 500px;
+    background: #00ccff;
+    bottom: 10%;
+    right: 15%;
+    animation: float 8s infinite ease-in-out reverse;
+}
+
+@keyframes float {
+    0%, 100% { transform: translate(0, 0); }
+    50% { transform: translate(30px, -30px); }
+}
+
+/* Slider Container */
+.slider-container {
+    width: 85%;
+    max-width: 1100px;
+    height: 650px;
+    position: relative;
+    background: rgba(20, 20, 20, 0.5); /* Glassmorphism effect */
+    border: 1px solid #333;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.slider-wrapper {
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out, transform 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    pointer-events: none; /* Prevent interaction when hidden */
+}
+
+.slide.active {
+    opacity: 1;
+    pointer-events: all;
+    transform: scale(1);
+}
+
+/* Feature Images */
+.image-container {
+    width: 100%;
+    height: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.placeholder-img {
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    background: linear-gradient(145deg, #121212, #000);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.placeholder-img i {
+    font-size: 5rem;
+    color: #444;
+}
+.feature-image {
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #333;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Specific colors for specific slide icons */
+.slide:nth-child(1) .placeholder-img i { color: #00ff88; text-shadow: 0 0 20px rgba(0, 255, 136, 0.4); }
+.slide:nth-child(2) .placeholder-img i { color: #00ccff; text-shadow: 0 0 20px rgba(0, 204, 255, 0.4); }
+.slide:nth-child(3) .placeholder-img i { 
+    background: -webkit-linear-gradient(#00ff88, #00ccff); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
+
+/* Text Content */
+.text-content {
+    max-width: 700px;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.text-content h2 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.text-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #ffffff; /* Explicitly white as requested */
+    font-weight: 300;
+}
+
+/* Navigation Buttons */
+.nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #fff;
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: #00ff88;
+    color: #00ff88;
+}
+
+.nav-btn:active {
+    transform: translateY(-50%) scale(0.9);
+}
+
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+/* Indicators */
+.indicators {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    z-index: 10;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: #333;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: 1px solid #555;
+}
+
+.dot.active {
+    background-color: #00ff88;
+    box-shadow: 0 0 10px #00ff88;
+    border-color: #00ff88;
+    transform: scale(1.2);
+}

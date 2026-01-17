@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muscle Vigour</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <img class="logo_main" src="app_logo_trans.png">
+        <div class="logo-container">
+            <h1 class="logo"><span class="highlight-green">Muscle</span> <span class="highlight-blue">Vigour</span></h1>
+        </div>
+        <div class="auth-buttons">
+            <button class="btn btn-login">Log In</button>
+            <button class="btn btn-signup">Sign Up</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="slider-container">
+            <div class="bg-shape shape-1"></div>
+            <div class="bg-shape shape-2"></div>
+
+            <div class="slider-wrapper">
+                
+                <div class="slide active">
+                    
+                    <div class="image-container">
+                        <div class="placeholder-img feature-1-img">
+                            <img class="feature-image" src="to_do_list.png"></img>
+                        </div>
+                    </div>
+                    <div class="text-content">
+                        <h2><span class="highlight-green">Day-Wise</span> To-Do List</h2>
+                        <p>Plan your regular workouts with precision. Organize exercises based on categories such as intensity, posture (sitting, standing, lying down), and specific purposes like weight loss or muscle building. Keep your routine structured and efficient.</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    
+                    <div class="image-container">
+                        <div class="placeholder-img feature-2-img">
+                           <img class="feature-image" src="goals.png"></img>
+                        </div>
+                    </div>
+                    <div class="text-content">
+                        <h2>Goals & <span class="highlight-blue">Achievements</span></h2>
+                        <p>Visualize your success. List your fitness goals and track your progress in real-time. Tick off milestones as you crush them, or review missed targets to adjust your strategy. Motivation starts with seeing how far you've come.</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    
+                    <div class="image-container">
+                        <div class="placeholder-img feature-3-img">
+                            <img class="feature-image" src="FitAI.png"></img>
+                        </div>
+                    </div>
+                    <div class="text-content">
+                        <h2>Meet <span class="highlight-green">Fit</span><span class="highlight-blue">AI</span></h2>
+                        <p>Your personal AI fitness coach. FitAI analyzes your requirements to suggest tailored exercises and personalized diet plans. Whether you need a low-carb meal idea or a high-intensity interval routine, FitAI is here to guide you 24/7.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="nav-btn prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="nav-btn next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            
+            <div class="indicators">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
